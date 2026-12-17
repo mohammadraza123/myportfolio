@@ -1,4 +1,4 @@
-import React, { useContext, useState, useEffect } from "react";
+import React, {useContext} from "react";
 import { Fade } from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 import "swiper/css";
@@ -6,21 +6,11 @@ import "swiper/css/pagination";
 import "swiper/css/navigation";
 import "swiper/css/effect-fade";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Pagination, Navigation, EffectFade } from "swiper/modules";
+import {Pagination, Navigation} from "swiper/modules";
 import { bigProjects } from "../../portfolio";
 import "./StartupProjects.scss";
 
 export default function StartupProject() {
-  const [selectedProject, setSelectedProject] = useState(null); // State for the preview modal (store the entire project)
-  const [initialSlide, setInitialSlide] = useState(0); // State for the initial slide in the preview modal
-
-  // Clean up scroll behavior on component unmount
-  useEffect(() => {
-    return () => {
-      document.body.style.overflow = "auto";
-    };
-  }, []);
-
   function openUrlInNewTab(url) {
     if (!url) return;
     const win = window.open(url, "_blank");
@@ -29,21 +19,6 @@ export default function StartupProject() {
 
   const { isDark } = useContext(StyleContext);
   if (!bigProjects.display) return null;
-
-  // Open the preview modal with the selected project and initial slide
-  const openPreview = (project, slideIndex) => {
-    setSelectedProject(project);
-    setInitialSlide(slideIndex);
-    // Hide scroll on the body
-  };
-
-  // Close the preview modal
-  const closePreview = () => {
-    setSelectedProject(null);
-    setInitialSlide(0);
-    // Restore scroll on the body
-    document.body.style.overflow = "auto";
-  };
 
   return (
     <Fade bottom duration={1000} distance="20px">
@@ -83,7 +58,6 @@ export default function StartupProject() {
                           src={img}
                           alt={project.projectName}
                           className="project-image"
-                          onClick={() => openPreview(project, idx)} // Open preview on click
                         />
                       </SwiperSlide>
                     ))}
