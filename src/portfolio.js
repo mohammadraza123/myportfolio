@@ -21,12 +21,11 @@ const illustration = {
 
 const greeting = {
   username: "Mohammad Raza",
-  title: "Hi, it's Mohammad Raza",
+  title: "Hi, I'm Mohammad Raza",
   subTitle: emoji(
-    "A passionate Mern-Stack Developer with 2+ years of hands-on experience in building and scaling modern web applications from the ground up. I specialize in both frontend and backend development, user-focused solutions that are fast, and scalable.A problem-solver at heart ❤️."
+    "MERN Stack Developer with 2+ years of experience building modern, scalable web applications using MongoDB, Express.js, React.js, and Node.js. I specialize in TypeScript, Next.js, NestJS, Tailwind CSS, Redux, RESTful API design, and database modeling, and use AI-powered development tools to code, debug, optimize, and solve problems efficiently."
   ),
-  resumeLink:
-    "https://drive.google.com/file/d/1I9wxE4XVw4sUTP5xSofXCrxTE03YhreD/view?usp=sharing", // Set to empty to hide the button
+  resumeLink: true,
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -42,17 +41,14 @@ const socialMediaLinks = {
 // Skills Section
 
 const skillsSection = {
-  title: "What I do",
-  subTitle: "CRAZY MERN STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  title: "What I Do",
+  subTitle: "MERN STACK DEVELOPER BUILDING SCALABLE, USER-FRIENDLY FULL-STACK APPLICATIONS",
   skills: [
-    emoji(
-      "⚡ Develop highly interactive Frontend / User Interfaces for Web."
-    ),
-    emoji("⚡ Build powerful, scalable Backend APIs and server-side logic using modern technologies."),
-    emoji("⚡ Create Progressive Web Applications (PWA) with Single Page Application (SPA) architecture."),
-    emoji("⚡  Seamless integration of third-party services like Firebase, Stripe, Cloudinary, and more."),
-    emoji("⚡ Passionate about delivering high-quality, performance-optimized full stack solutions."),
-
+    emoji("⚡ Build responsive, component-based interfaces with React.js, Next.js, TypeScript, Redux, RTK Query, Tailwind CSS, and Ant Design."),
+    emoji("⚡ Develop scalable backend services and RESTful APIs with Node.js, Express.js, and NestJS."),
+    emoji("⚡ Design and integrate MongoDB and Firebase data models for reliable full-stack applications."),
+    emoji("⚡ Create role-based dashboards and workflows for education, ERP, and location-based systems."),
+    emoji("⚡ Build Progressive Web Applications with offline-first functionality and automated reporting."),
   ],
 
   softwareSkills: [
@@ -104,6 +100,18 @@ const skillsSection = {
       skillName: "Bootstrap",
       imageSrc: require("./assets/images/bootstrap.jpg"),
     },
+    {
+      skillName: "Redux",
+      imageSrc: require("./assets/images/react.png"),
+    },
+    {
+      skillName: "NestJS",
+      imageSrc: require("./assets/images/node.png"),
+    },
+    {
+      skillName: "Git / GitHub",
+      imageSrc: require("./assets/images/js.png"),
+    },
   ],
   
   display: true // Set false to hide this section, defaults to true
@@ -121,10 +129,9 @@ const educationInfo = {
       duration: "(Undergraduate)",
 
       descBullets: [
-        "Building a strong foundation in programming, data structures, and algorithms",
-        "Gaining hands-on experience in software development and problem-solving",
-        "Working on academic projects to simulate real-world software engineering tasks",
-        "Learning about computer systems, object-oriented programming, and database design"
+        "Building a strong foundation in software engineering, programming, and database design",
+        "Studying data structures, algorithms, object-oriented programming, and computer systems",
+        "Applying software development principles through real-world academic projects"
       ]
     },
     // {
@@ -163,39 +170,36 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Mern Stack Developer",
+      role: "MERN Stack Developer",
       company: "Digital Bee Studio",
       companylogo: require("./assets/images/digital_bee_studio_logo.jpg"),
-      date: "January 2025 – Present",
+      date: "03/2025 – Present",
       descBullets: [
-        "Developed responsive and dynamic frontend applications using React.js, focusing on reusable components and optimized performance.",
-        "Built and maintained backend services with Node.js, Express.js, and MongoDB, creating secure and scalable RESTful APIs.",
-        "Integrated frontend and backend systems to deliver complete, high-performance full-stack web applications.",
-        "Optimized application performance and improved scalability through best practices in full stack development."
+        "Developing a scalable School Portal Management System with role-based workflows and interactive dashboards.",
+        "Building full-stack features with MongoDB, Express.js, React.js, Node.js, Next.js, TypeScript, and Tailwind CSS.",
+        "Contributing RESTful APIs and responsive UI components for reliable academic administration workflows."
       ]
     },
     {
-      role: "Reactjs Developer",
+      role: "MERN Stack Developer",
       company: "Rayon Studios",
       companylogo: require("./assets/images/rayon.png"),
-      date: "March 2024 – December 2025",
+      date: "05/2024 – 02/2025",
       descBullets: [
-        "Built responsive and dynamic web applications using React.js, focusing on performance, scalability, and clean architecture.",
-        "Designed and developed reusable components to ensure maintainability and efficient UI development.",
-        "Worked with Backend development using Node.js, Express.js, and MongoDB to build RESTful APIs and server-side logic.",
-        "Implemented responsive designs across devices, improving user experience and interface consistency."
+        "Individually designed and developed complete full-stack websites end-to-end.",
+        "Built client-facing React interfaces and supporting Node.js backend logic.",
+        "Implemented application features, APIs, and mobile-responsive layouts as a Junior MERN Stack Developer."
       ]
     },
     {
-      role: "JavaScript Developer",
+      role: "Software Engineering Intern",
       company: "IT Panda",
       companylogo: require("./assets/images/itpanda.jpg"),
-      date: "May 2023 – January 2024",
+      date: "01/2024 – 03/2024",
       descBullets: [
-        "Built interactive web applications using React.js and modern JavaScript frameworks, focusing on performance and scalability.",
-        "Wrote clean, efficient, and ES6+ standard code to develop fast and responsive websites.",
-        "Enhanced UI interactivity, functionality, and user experience by leveraging core JavaScript skills and best practices.",
-        "Collaborated in agile development teams, delivering real-world web solutions aligned with project requirements."
+        "Completed a 3-month internship working on JavaScript, React.js, and Node.js projects.",
+        "Gained hands-on experience across frontend and backend fundamentals.",
+        "Strengthened core web development skills by contributing to real-world MERN stack tasks."
       ]
     },
     
@@ -213,114 +217,114 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "SOME OF THE PROJECTS OF MY CAREER",
+  title: "Featured Projects",
+  subtitle: "FULL-STACK PRODUCTS AND PLATFORMS I HAVE BUILT OR CONTRIBUTED TO",
   projects: [
     {
-      // image: require("./assets/images/boorowbe.png"),
-      projectName: "Borrowbe",
+      projectName: "My Quran Journey",
       images: [
-        require("./assets/images/borrowbe-1.png"),
-        require("./assets/images/borrowbe-2.png"),
-        require("./assets/images/borrowbe-3.png"),
-      ], // Add multiple images here
+        require("./assets/images/project-favicons/my-quran-journey.png")
+      ],
       projectDesc: [
         {
           description:
-            "BorrowBe is an online marketplace that enables users to rent out or lease products, services, and spaces..."
+            "A full-stack interactive application that helps children learn the Quran Surah-wise and Juz-wise."
         },
         {
-          description:
-          <>
-          <strong>Tech Stack:</strong> NextJS, Redux, Firebase, Node.js, Express.js, MongoDB, Tailwind CSS
-        </>
+          description: (
+            <>
+              <strong>Tech Stack:</strong> React, Node.js, Express.js, MongoDB
+            </>
+          )
         },
-        {
-          description: "Free ad posting for rental listings"
-        },
-        {
-          description: "Category-wise browsing (real estate, vehicles, services, etc.)"
-        },
-        {
-          description: "Real-time chat functionality between renters and providers"
-        },
-        {
-          description: "Secure backend with Express.js and MongoDB for listing and transaction management"
-        },
+        {description: "Includes audio recitations, multilingual translations, unlockable activities, and quiz-based memorization."},
+        {description: "Designed a responsive, reusable, and gamified interface for young users."}
       ],
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://borrowbe.com/"
+          url: "https://quran.myquranjourney.app"
         }
       ]
     },
     {
-      image: require("./assets/images/emporia.png"),
-      projectName: "Crystal Emporia (E-commerce)",
+      projectName: "Alif Kids",
       images: [
-        require("./assets/images/emporia-1.png"),
-        require("./assets/images/emporia-2.png"),
-        require("./assets/images/emporia-3.png"),
-      ], // Add multiple images here
+        require("./assets/images/project-favicons/alif-kids.png")
+      ],
       projectDesc: [
         {
           description:
-            "Crystal Emporia is a fully functional e-commerce platform. It provides a seamless shopping experience..."
+            "A full-stack children's digital library for Islamic stories, audiobooks, and animated learning content."
         },
         {
-          description:
-          <>
-          <strong>Tech Stack:</strong> ReactJS, Redux, Node.js, Express.js, MongoDB, Firebase, Tailwind CSS
-        </>
+          description: (
+            <>
+              <strong>Tech Stack:</strong> React, Node.js, MongoDB
+            </>
+          )
         },
-        {
-          description:
-            "I created the platform using a modern MERN stack architecture (MongoDB, Express.js, React, Node.js)..."
-        },
-        {
-          description:
-            "Implemented advanced features including product search, category filtering, cart and wishlist management..."
-        },
+        {description: "Supports multi-profile management and membership-based content unlocking."},
+        {description: "Built responsive layouts and smooth content discovery for an engaging kid-friendly experience."}
       ],
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://crystalemporia.com/"
+          url: "https://www.alifkids.app"
         }
       ]
     },
     {
-      image: require("./assets/images/olx.png"),
-      projectName: "Olx Project",
+      projectName: "Smart School Solutions",
       images: [
-        require("./assets/images/olx-1.png"),
-        require("./assets/images/olx-2.png"),
-        require("./assets/images/olx-3.png"),
-      ], // Add multiple images here
+        require("./assets/images/project-favicons/smart-school.png")
+      ],
       projectDesc: [
         {
           description:
-            "I created an OLX Clone project using React, Firebase, Redux, and React Router. This project involved..."
+            "A comprehensive school management SaaS/ERP platform covering curriculum, attendance, payroll, finance, admissions, and communications."
         },
         {
-          description:
-          <>
-            <strong>Tech Stack:</strong> ReactJS, Redux, Firebase, React Router, Tailwind CSS
-          </>
+          description: (
+            <>
+              <strong>Tech Stack:</strong> React, REST APIs, Next.js, Tailwind CSS
+            </>
+          )
         },
-        {
-          description: "Managed global state with Redux and implemented dynamic routing for smooth navigation..."
-        },
-        {
-          description:
-            "The project demonstrates building a full-stack responsive marketplace application..."
-        },
+        {description: "Built responsive, multilingual UI components for web and mobile users."},
+        {description: "Serves administrators, teachers, students, and parents."}
       ],
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://olx-ecommerce.vercel.app/"
+          url: "https://portal.smartschool.solutions"
+        }
+      ]
+    },
+    {
+      projectName: "Work-Track",
+      images: [
+        require("./assets/images/project-favicons/work-track.png")
+      ],
+      projectDesc: [
+        {
+          description:
+            "A location-based check-in/check-out attendance system for employees to record work hours via geolocation."
+        },
+        {
+          description: (
+            <>
+              <strong>Tech Stack:</strong> React, Node.js, Express.js, MongoDB, PWA
+            </>
+          )
+        },
+        {description: "Includes automated monthly email reports and secure authentication."},
+        {description: "Designed with offline-first PWA functionality for reliable field use."}
+      ],
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://work-track-frontend-topaz.vercel.app"
         }
       ]
     }

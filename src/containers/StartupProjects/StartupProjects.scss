@@ -28,6 +28,7 @@
 .project-card {
   display: flex;
   flex-direction: column;
+  height: 100%;
   background-color: $lightBackground2;
   padding: 1.5rem;
   border-radius: 10px;
@@ -50,6 +51,16 @@
 
 .project-detail {
   text-align: center;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.project-card-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 0.75rem;
 }
 
 .project-card-light:hover {
@@ -97,6 +108,8 @@
 .project-slider {
   position: relative;
   width: 100%;
+  height: 250px;
+  flex: 0 0 250px;
   // overflow: hidden;
 }
 
@@ -104,6 +117,10 @@
 .swiper-container {
   width: 100%;
   height: 100%;
+}
+
+.project-slider .swiper {
+  height: 250px;
 }
 
 /* Swiper Slide */
@@ -119,7 +136,8 @@
 .project-image {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background: transparent;
   border-radius: 8px;
   transition: transform 0.3s ease-in-out;
   cursor: pointer;
@@ -236,6 +254,11 @@
 
   .project-slider {
     height: 250px; /* Reduce height for mobile */
+    flex-basis: 250px;
+  }
+
+  .project-slider .swiper {
+    height: 250px;
   }
 
   .swiper-slide {
@@ -243,7 +266,7 @@
   }
 
   .project-image {
-    object-fit: cover;
+    object-fit: contain;
   }
 
   .image-preview-modal {
@@ -293,6 +316,11 @@
 @media (max-width: 480px) {
   .project-slider {
     height: 200px; /* Further reduce height for very small screens */
+    flex-basis: 200px;
+  }
+
+  .project-slider .swiper {
+    height: 200px;
   }
 
   .image-preview-content {
