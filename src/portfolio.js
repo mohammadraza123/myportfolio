@@ -221,29 +221,29 @@ const bigProjects = {
   subtitle: "FULL-STACK PRODUCTS AND PLATFORMS I HAVE BUILT OR CONTRIBUTED TO",
   projects: [
     {
-      projectName: "My Quran Journey",
+      projectName: "TG Luxury Stay",
       images: [
-        require("./assets/images/project-favicons/my-quran-journey.png")
+        require("./assets/images/project-favicons/tg-luxury-stay.png")
       ],
       projectDesc: [
         {
           description:
-            "A full-stack interactive application that helps children learn the Quran Surah-wise and Juz-wise."
+            "A premium luxury resort and residence website showcasing villas, wellness facilities, and spa experiences."
         },
         {
           description: (
             <>
-              <strong>Tech Stack:</strong> React, Node.js, Express.js, MongoDB
+              <strong>Tech Stack:</strong> Next.js, React
             </>
           )
         },
-        {description: "Includes audio recitations, multilingual translations, unlockable activities, and quiz-based memorization."},
-        {description: "Designed a responsive, reusable, and gamified interface for young users."}
+        {description: "Features resort and residence pages, amenities, and streamlined booking navigation."},
+        {description: "Designed for a polished, responsive luxury travel experience."}
       ],
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://quran.myquranjourney.app"
+          url: "https://tgluxurystay.com/"
         }
       ]
     },
@@ -275,29 +275,29 @@ const bigProjects = {
       ]
     },
     {
-      projectName: "Smart School Solutions",
+      projectName: "Akodah",
       images: [
-        require("./assets/images/project-favicons/smart-school.png")
+        require("./assets/images/project-favicons/akodah.ico")
       ],
       projectDesc: [
         {
           description:
-            "A comprehensive school management SaaS/ERP platform covering curriculum, attendance, payroll, finance, admissions, and communications."
+            "A creative digital agency platform for web design, mobile applications, and branding solutions."
         },
         {
           description: (
             <>
-              <strong>Tech Stack:</strong> React, REST APIs, Next.js, Tailwind CSS
+              <strong>Services:</strong> Web Design, Mobile Apps, Digital Branding
             </>
           )
         },
-        {description: "Built responsive, multilingual UI components for web and mobile users."},
-        {description: "Serves administrators, teachers, students, and parents."}
+        {description: "Supports businesses from startups to enterprises with polished digital experiences."},
+        {description: "Built around responsive, accessible, and brand-focused solutions."}
       ],
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://portal.smartschool.solutions"
+          url: "https://akodah.com/"
         }
       ]
     },
