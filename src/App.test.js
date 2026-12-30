@@ -1,23 +1,17 @@
 import React from "react";
 import ReactDOM from "react-dom";
+import {act} from "react-dom/test-utils";
 import App from "./App";
+import {archive, profile, projects} from "./site/content";
 
-Object.defineProperty(window, "matchMedia", {
-  writable: true,
-  value: jest.fn().mockImplementation(query => ({
-    matches: false,
-    media: query,
-    onchange: null,
-    addListener: jest.fn(), // Deprecated
-    removeListener: jest.fn(), // Deprecated
-    addEventListener: jest.fn(),
-    removeEventListener: jest.fn(),
-    dispatchEvent: jest.fn()
-  }))
-});
-
-it("renders without crashing", () => {
+it("renders every project and the resume download", () => {
   const div = document.createElement("div");
-  ReactDOM.render(<App />, div);
-  ReactDOM.unmountComponentAtNode(div);
+  act(() => {
+    ReactDOM.render(<App />, div);
+  });
+  [...projects, ...archive].forEach(p => expect(div.textContent).toContain(p.title));
+  expect(div.querySelector(`a[download][href="${profile.resume}"]`)).not.toBeNull();
+  act(() => {
+    ReactDOM.unmountComponentAtNode(div);
+  });
 });

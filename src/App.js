@@ -1,13 +1,6 @@
 import React from "react";
-import "./App.scss";
-import Main from "./containers/Main";
+import Site from "./site/Site";
 
-function App() {
-  return (
-    <div>
-      <Main />
-    </div>
-  );
+export default function App() {
+  return <Site />;
 }
-
-export default App;
