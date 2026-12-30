@@ -6,9 +6,7 @@ import worktrack from "./assets/worktrack.webp";
 import borrowbe from "./assets/borrowbe.webp";
 import emporia from "./assets/emporia.webp";
 import frissko from "./assets/frissko.webp";
-import brightmindly from "./assets/brightmindly.webp";
 import beastzone from "./assets/beastzone.webp";
-import blockchain from "./assets/blockchain.webp";
 import fintech from "./assets/fintech.webp";
 import olx from "./assets/olx.webp";
 
